@@ -46,6 +46,14 @@ export const portfolio: PortfolioData = {
   experience: [],
   projects: [
     {
+      title: 'Snap Class — AI-Powered Attendance System',
+      description: 'Built an attendance management app that helps teachers record and review student attendance using face and voice recognition',
+      technologies: ["Python", "Scikit-learn", "Streamlit", "Supabase(PostgreSQL)", "bcrypt", "dlib"],
+      image: '/images/projects/snap-class.png',
+      liveUrl: 'https://my-snap-class.vercel.app',
+      repoUrl: "https://github.com/ankurgangwar4575-tech/AI-Powered-Attendance-System"
+    },
+    {
       title: 'E-Commerce Growth Analytics',
       description: 'Developed an end-to-end machine learning platform and business intelligence dashboard for E-Commerce analytics',
       technologies: ["Python", "Scikit-learn", "LightGBM", "FastAPI", "React.js", "Tailwind CSS"],
