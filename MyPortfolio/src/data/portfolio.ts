@@ -46,6 +46,14 @@ export const portfolio: PortfolioData = {
   experience: [],
   projects: [
     {
+      title: 'Secret Santa, Sorted',
+      description: 'A privacy-first, serverless Secret Santa gift exchange platform built on AWS for WeMakeDevs Winter Hacks ',
+      technologies: ["React", "Amazon-Cognito", "Amazon API Gateway", "AWS Lambda", "Amazon DynamonDB", "AWS Sam","Jest"],
+      image: '/images/projects/santa.png',
+      liveUrl: 'https://secret-santa-wc5agc.amplify.app',
+      repoUrl: "https://github.com/ankurgangwar4575-tech/Secret-Santa-Sorted"
+    },
+    {
       title: 'Snap Class — AI-Powered Attendance System',
       description: 'Built an attendance management app that helps teachers record and review student attendance using face and voice recognition',
       technologies: ["Python", "Scikit-learn", "Streamlit", "Supabase(PostgreSQL)", "bcrypt", "dlib"],
