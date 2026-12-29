@@ -46,6 +46,14 @@ export const portfolio: PortfolioData = {
   experience: [],
   projects: [
     {
+      title: 'AI Resume ATS Scorer',
+      description: 'An AI-assisted resume analysis app that reviews a resume against common ATS (Applicant Tracking System)',
+      technologies: ["Python", "FastAPI", "PostgreSQL (Supabase)", "Groq API", "Sentence Transformers", "spaCy","PDF Plumber","PyPDF2"],
+      image: '/images/projects/ATS.png',
+      liveUrl: 'https://ai-resumee-system.streamlit.app',
+      repoUrl: "https://github.com/ankurgangwar4575-tech/AI-Resume-ATS-System"
+    },
+    {
       title: 'Secret Santa, Sorted',
       description: 'A privacy-first, serverless Secret Santa gift exchange platform built on AWS for WeMakeDevs Winter Hacks ',
       technologies: ["React", "Amazon-Cognito", "Amazon API Gateway", "AWS Lambda", "Amazon DynamonDB", "AWS Sam","Jest"],
